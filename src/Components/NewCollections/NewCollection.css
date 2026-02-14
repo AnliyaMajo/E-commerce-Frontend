@@ -1,0 +1,29 @@
+
+.new-collections{
+    display: flex;
+    align-items:center;
+    gap:10px;
+    flex-direction: column;
+    height: 90vh;
+    margin-bottom:700px;
+}
+.new-collections h1{
+    color: #171717;
+    font-size:50px;
+    font-weight:600;
+   margin-top:70px;
+
+}
+.new-collections hr{
+    width:200px;
+    height:6px;
+    border-radius:10px;
+    background:#252525;
+}
+.collections{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    /* grid-template-columns: repeat(4, 1fr); */
+    margin-top:50px;
+    gap:30px;
+}
